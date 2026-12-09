@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.6",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.6/TA_Tool_Update_1.6.3.6.zip",
-  "sha256": "6264AEFF8D3455B1D114FA5DCC998871D7680CC72C6D1EF0827F7A3BB91C0055",
-  "notes": "Khóa ký mới, máy chủ kích hoạt HTTPS và đồng bộ bản quyền trong Setup."
+  "version": "1.6.3.7",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.7/TA_Tool_Update_1.6.3.7.zip",
+  "sha256": "EE210F4A4EA70C70D256FCB8797D22F7CAC1B059F3A36A9D32D8EC6E6C490B6F",
+  "notes": "Cải thiện độ ổn định."
 }
