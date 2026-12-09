@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.7",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.7/TA_Tool_Update_1.6.3.7.zip",
-  "sha256": "EE210F4A4EA70C70D256FCB8797D22F7CAC1B059F3A36A9D32D8EC6E6C490B6F",
-  "notes": "Cải thiện độ ổn định."
+  "version": "1.6.3.8",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.8/TA_Tool_Update_1.6.3.8.zip",
+  "sha256": "C08AD8A9EA44F140260785E99196AD30C87D8C410CC188134702A12DDE42CE76",
+  "notes": "Thêm lệnh OF15 và TUONGTRAT vào TA_tool.dll."
 }
