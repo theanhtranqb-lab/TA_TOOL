@@ -1,8 +1,12 @@
 # TA Tool
 
-Bản chính thức hiện tại là [TA Tool v1.6.3.11](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.11) cho AutoCAD 2022–2026 trên Windows x64.
+Bản chính thức hiện tại là [TA Tool v1.6.3.12](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.12) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.11](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.11/TA_Tool_Setup_1.6.3.11.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+[Tải Setup 1.6.3.12](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.12/TA_Tool_Setup_1.6.3.12.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+
+**Ghi chú MLeader**
+
+GC và GHICHU tự cập nhật điểm nối vào giữa dòng chữ cuối ở cả hai phía cho style mới và style hiện có theo tỷ lệ Dim. Không cần chạy lại V50 hoặc V100.
 
 TA Tool đồng bộ thông tin gia hạn, thu hồi key và khóa máy qua TA Telemetry Hub. Mở `TA_INFO` và bấm **Kiểm tra** để cập nhật ngay. Thời gian ngoại tuyến tối đa là 7 ngày từ lần đồng bộ hợp lệ, trong thời hạn của key.
 

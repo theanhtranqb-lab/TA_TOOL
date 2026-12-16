@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.11",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.11/TA_Tool_Update_1.6.3.11.zip",
-  "sha256": "00AF6DD31AB74EE745C0BAE6958BABA40E41C8192C0DABAA9E79193E5E1B37F2",
-  "notes": "Đồng bộ bản quyền qua TA Telemetry Hub. Nhận gia hạn tự động, giữ thời hạn ngoại tuyến 7 ngày."
+  "version": "1.6.3.12",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.12/TA_Tool_Update_1.6.3.12.zip",
+  "sha256": "59A8A14809566D906F0C49B6FF304781D5A5C0BF1BBB92D1981449F509E117A2",
+  "notes": "GC và GHICHU tự cập nhật điểm nối vào giữa dòng chữ cuối ở cả hai phía cho style mới và style hiện có theo tỷ lệ Dim. Không cần chạy lại V50 hoặc V100."
 }
