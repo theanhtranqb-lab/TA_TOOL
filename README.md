@@ -1,8 +1,12 @@
 # TA Tool
 
-Bản chính thức hiện tại: [TA Tool v1.6.3.5 — Sửa tỷ lệ ký hiệu Hatch trong TKH](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.5).
+Bản chính thức hiện tại là [TA Tool v1.6.3.11](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.11) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.5](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.5/TA_Tool_Setup_1.6.3.5.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy TA_Tool_Setup.exe. Máy từ 1.6.3 trở lên có thể dùng TAUPDATE qua `online-manifest-v2.json`; máy 1.6.2 trở xuống chạy Setup một lần. Feed cũ giữ nguyên.
+[Tải Setup 1.6.3.11](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.11/TA_Tool_Setup_1.6.3.11.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+
+TA Tool đồng bộ thông tin gia hạn, thu hồi key và khóa máy qua TA Telemetry Hub. Mở `TA_INFO` và bấm **Kiểm tra** để cập nhật ngay. Thời gian ngoại tuyến tối đa là 7 ngày từ lần đồng bộ hợp lệ, trong thời hạn của key.
+
+## Ghi chú bản 1.6.3.5
 
 TKH/TKHSEL giữ đúng scale/spacing của hatch gốc trong bảng ký hiệu; khung mẫu và bảng vẫn theo tỷ lệ DIMTXT hiện hành. Bảng ký hiệu cũ cần tạo lại để áp dụng bản sửa. Hatch gốc, số lượng và diện tích được giữ nguyên.
 

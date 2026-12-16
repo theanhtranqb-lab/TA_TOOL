@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.10",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.10/TA_Tool_Update_1.6.3.10.zip",
-  "sha256": "FBAA537911E44149074961F96DA89134B261A0541810F490DA855958F8BC1397",
-  "notes": "Cải thiện hiệu suất."
+  "version": "1.6.3.11",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.11/TA_Tool_Update_1.6.3.11.zip",
+  "sha256": "00AF6DD31AB74EE745C0BAE6958BABA40E41C8192C0DABAA9E79193E5E1B37F2",
+  "notes": "Đồng bộ bản quyền qua TA Telemetry Hub. Nhận gia hạn tự động, giữ thời hạn ngoại tuyến 7 ngày."
 }
