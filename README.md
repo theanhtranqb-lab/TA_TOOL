@@ -1,8 +1,14 @@
 # TA Tool
 
-Bản chính thức hiện tại là [TA Tool v1.6.3.12](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.12) cho AutoCAD 2022–2026 trên Windows x64.
+Bản chính thức hiện tại là [TA Tool v1.6.3.13](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.13) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.12](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.12/TA_Tool_Setup_1.6.3.12.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+[Tải Setup 1.6.3.13](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.13/TA_Tool_Setup_1.6.3.13.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+
+**Cắt lớp vật liệu**
+
+- `THEM_CAUTAO` quản lý 10 nhóm cấu tạo và gợi ý mã theo vị trí sử dụng.
+- `GHICHU_CATLOP_VATLIEU` đặt KH_CVL theo tỷ lệ hiện hành. Chọn nhóm, xem trước các lớp và xác nhận mã.
+- `TK_CATLOP_CAUTAO` quét các ký hiệu đã chọn hoặc toàn bản vẽ, sau đó bố trí bảng trên khổ A3 ngang.
 
 **Ghi chú MLeader**
 

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.12",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.12/TA_Tool_Update_1.6.3.12.zip",
-  "sha256": "59A8A14809566D906F0C49B6FF304781D5A5C0BF1BBB92D1981449F509E117A2",
-  "notes": "GC và GHICHU tự cập nhật điểm nối vào giữa dòng chữ cuối ở cả hai phía cho style mới và style hiện có theo tỷ lệ Dim. Không cần chạy lại V50 hoặc V100."
+  "version": "1.6.3.13",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.13/TA_Tool_Update_1.6.3.13.zip",
+  "sha256": "EF268077D2329005A700BF950065A3A342A54979B72D6873FCB1813FCDB92645",
+  "notes": "Thư viện 10 nhóm cấu tạo theo vị trí. GHICHU_CATLOP_VATLIEU đặt KH_CVL và chọn mã có xem trước. TK_CATLOP_CAUTAO quét ký hiệu và bố trí bảng trên khổ A3 ngang."
 }
