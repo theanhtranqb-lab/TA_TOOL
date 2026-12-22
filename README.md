@@ -1,8 +1,14 @@
 # TA Tool
 
-Bản chính thức hiện tại là [TA Tool v1.6.3.13](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.13) cho AutoCAD 2022–2026 trên Windows x64.
+Bản chính thức hiện tại là [TA Tool v1.6.3.14](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.14) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.13](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.13/TA_Tool_Setup_1.6.3.13.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+[Tải Setup 1.6.3.14](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.14/TA_Tool_Setup_1.6.3.14.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+
+**Lát sàn và thống kê gạch**
+
+- `KYHIEU_SAN` quản lý loại sàn trong DWG. Tích các loại cần thống kê rồi bấm **Lưu và chèn bảng** để đặt bảng diện tích, số viên chẵn và viên cắt.
+- `HATCH_SAN` hỗ trợ lát vuông, chữ nhật, xương cá, lục giác. Chọn điểm kín hoặc nhiều polyline rồi chọn mốc tại góc hoặc trung điểm. Viên mốc có hai đường chéo và hai mũi tên. Ký hiệu `.SPEC_CAP_Floor` nằm ở tâm vùng, tách `SP-01` hoặc `SP01` thành SP và 01.
+- Chọn **Hatch vật liệu** để phân biệt các loại sàn cùng kích thước bằng mẫu AutoCAD có tỷ lệ và góc riêng. KYHIEU_SAN chỉ cộng lớp lát chính. Mỗi vị trí bị cắt tính một viên, chưa gồm hao hụt hay tận dụng phần thừa. Mở lại bảng quản lý và chèn bảng mới để cập nhật số liệu.
 
 **Cắt lớp vật liệu**
 

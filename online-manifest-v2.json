@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.13",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.13/TA_Tool_Update_1.6.3.13.zip",
-  "sha256": "EF268077D2329005A700BF950065A3A342A54979B72D6873FCB1813FCDB92645",
-  "notes": "Thư viện 10 nhóm cấu tạo theo vị trí. GHICHU_CATLOP_VATLIEU đặt KH_CVL và chọn mã có xem trước. TK_CATLOP_CAUTAO quét ký hiệu và bố trí bảng trên khổ A3 ngang."
+  "version": "1.6.3.14",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.14/TA_Tool_Update_1.6.3.14.zip",
+  "sha256": "EADAD42AF1D506A5E827327753F9D892E50BC03D46D450309648FBD24C54B449",
+  "notes": "KYHIEU_SAN quản lý loại sàn và thống kê diện tích, viên chẵn, viên cắt. HATCH_SAN lát chữ nhật, xương cá hoặc lục giác, hỗ trợ hatch vật liệu AutoCAD, ký hiệu viên mốc và block .SPEC_CAP_Floor."
 }
