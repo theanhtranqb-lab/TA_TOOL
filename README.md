@@ -1,8 +1,8 @@
 # TA Tool
 
-Bản chính thức hiện tại là [TA Tool v1.6.3.16](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.16) cho AutoCAD 2022–2026 trên Windows x64.
+Bản chính thức hiện tại là [TA Tool v1.6.3.17](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.17) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.16](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.16/TA_Tool_Setup_1.6.3.16.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+[Tải Setup 1.6.3.17](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.17/TA_Tool_Setup_1.6.3.17.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
 
 **Ký hiệu và hatch trần, sàn**
 
@@ -15,6 +15,8 @@ Bản chính thức hiện tại là [TA Tool v1.6.3.16](https://github.com/thea
 2. Chạy lệnh hatch, chọn loại rồi bấm trong vùng kín hoặc chọn nhiều polyline kín. Có bốn kiểu gồm vuông / chữ nhật, xương cá, lục giác và **Vật liệu tấm lớn**. Mỗi vùng có ký hiệu tại tâm. Ví dụ `AP-01` và `AP01` đều điền SP = AP và NO = 01.
 3. Với kiểu lát theo viên, chọn góc để đặt hai hướng hoặc trung điểm để đặt ba hướng. Chọn `LienKe` rồi bấm viên mốc hoặc hatch liền kề cùng nhóm để nối ron. Dùng cùng thông số và góc quay. Có thể phủ thêm hatch vật liệu để phân biệt các loại cùng kích thước. Tấm lớn chỉ dùng mẫu AutoCAD và tính diện tích.
 4. Trong lệnh quản lý, **Lưu và chèn bảng** tạo bảng thống kê. **Tạo bảng ký hiệu** mở danh sách mặc định chọn tất cả, có tùy chọn ghi tổng diện tích. Mỗi block theo tên vật liệu gồm ô mẫu 20 × 20 mm và ô thông tin 30 × 20 mm ở bên phải. Kích thước theo tỷ lệ hiện hành, mỗi hàng 7 block.
+
+Từ 1.6.3.17, trong **Tạo bảng ký hiệu sàn** và **Tạo bảng ký hiệu trần**, tên, quy cách và diện tích dùng MTEXT trên layer `.A.070.Text`. Chữ cao 2 mm khi in đúng tỷ lệ hiện hành và tự xuống dòng trong khung 30 × 20 mm. Nếu nội dung không vừa, TA liệt kê mã và tên từng loại cần rút gọn trước khi hỏi điểm chèn. Bấm **Quay lại sửa** để chỉnh nội dung, hoặc bỏ tùy chọn ghi diện tích. Chèn bảng mới để áp dụng thay đổi. Block cũ và bảng thống kê dạng cột giữ nguyên.
 
 Chèn lại bảng để cập nhật số liệu. Mỗi vị trí bị cắt tính một viên, chưa gồm hao hụt hay tận dụng phần thừa.
 

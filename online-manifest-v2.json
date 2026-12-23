@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.16",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.16/TA_Tool_Update_1.6.3.16.zip",
-  "sha256": "C3B8D6C4DCDEAEDD6491340121B8E88A8954E0266783516BE5B270D090755F36",
-  "notes": "Thêm KYHIEU_TRAN và HATCH_TRAN trên layer .A.400.Tran với block .SPEC_CAP_Celling. Trần và sàn có danh mục riêng, xuất nhập JSON và tạo bảng ký hiệu dạng block, 7 mẫu mỗi hàng."
+  "version": "1.6.3.17",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.17/TA_Tool_Update_1.6.3.17.zip",
+  "sha256": "59D828110B62F7848996F0883B1DA41EBB005AFB9B98C44ED3C14CB8989A3983",
+  "notes": "Bảng ký hiệu sàn và trần dùng chữ MTEXT trên layer .A.070.Text, cao 2 mm khi in theo tỷ lệ hiện hành. Tên, quy cách và diện tích tự xuống dòng. TA báo mã và tên từng loại vượt khung 30 × 20 mm để sửa trước khi chèn."
 }
