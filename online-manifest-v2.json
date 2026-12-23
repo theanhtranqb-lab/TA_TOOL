@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.15",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.15/TA_Tool_Update_1.6.3.15.zip",
-  "sha256": "04B12F7DBF1A52E6EE670BC6F0730D728BACD75424E4C88F01A38AAD574E5597",
-  "notes": "HATCH_SAN thêm mốc Liên kề để nối lưới lát, hai hướng tại góc và ba hướng ở giữa cạnh. Đầu mũi tên lớn gấp đôi. KYHIEU_SAN thêm kiểu Vật liệu tấm lớn chỉ tính diện tích và diễn giải quy cách sau kích thước."
+  "version": "1.6.3.16",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.16/TA_Tool_Update_1.6.3.16.zip",
+  "sha256": "C3B8D6C4DCDEAEDD6491340121B8E88A8954E0266783516BE5B270D090755F36",
+  "notes": "Thêm KYHIEU_TRAN và HATCH_TRAN trên layer .A.400.Tran với block .SPEC_CAP_Celling. Trần và sàn có danh mục riêng, xuất nhập JSON và tạo bảng ký hiệu dạng block, 7 mẫu mỗi hàng."
 }

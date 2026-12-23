@@ -1,16 +1,22 @@
 # TA Tool
 
-Bản chính thức hiện tại là [TA Tool v1.6.3.15](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.15) cho AutoCAD 2022–2026 trên Windows x64.
+Bản chính thức hiện tại là [TA Tool v1.6.3.16](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.16) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.15](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.15/TA_Tool_Setup_1.6.3.15.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+[Tải Setup 1.6.3.16](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.16/TA_Tool_Setup_1.6.3.16.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
 
-**Lát sàn và thống kê gạch**
+**Ký hiệu và hatch trần, sàn**
 
-- `KYHIEU_SAN` quản lý loại sàn trong DWG. Nhập diễn giải để bảng ghi chẳng hạn `600*600 – Gạch granite màu xám`. Tích các loại cần thống kê, bấm **Lưu và chèn bảng**. Chèn lại bảng khi cần cập nhật diện tích, số viên chẵn và viên cắt.
-- `HATCH_SAN` hỗ trợ lát vuông / chữ nhật, xương cá, lục giác và **Vật liệu tấm lớn**. Chọn điểm trong vùng kín hoặc chọn các polyline kín. Mỗi vùng có ký hiệu `.SPEC_CAP_Floor` ở tâm. Mã `SP-01` hoặc `SP01` cho SP và 01.
-- Mốc góc có hai hướng vào sàn. Mốc giữa cạnh có hai hướng dọc cạnh và một hướng vào trong. Để nối ron, chọn `LienKe` tại bước chọn mốc rồi bấm viên mốc hoặc hatch lát của sàn bên cạnh. Dùng cùng thông số lát và góc quay.
-- **Hatch vật liệu** phân biệt các loại gạch cùng kích thước bằng mẫu AutoCAD. Bảng chỉ cộng lớp lát chính. Mỗi vị trí bị cắt tính một viên, chưa gồm hao hụt hay tận dụng phần thừa. **Vật liệu tấm lớn** chỉ dùng mẫu AutoCAD và thống kê diện tích.
+| Hạng mục | Quản lý | Tạo hatch | Layer | Block ký hiệu |
+| --- | --- | --- | --- | --- |
+| Trần | `KYHIEU_TRAN` | `HATCH_TRAN` | `.A.400.Tran` | `.SPEC_CAP_Celling` |
+| Sàn | `KYHIEU_SAN` | `HATCH_SAN` | `.A.500.San` | `.SPEC_CAP_Floor` |
 
+1. Thêm loại vật liệu trong lệnh quản lý. Có thể **Xuất JSON** hoặc **Nhập JSON** để dùng lại danh mục ở bản vẽ khác. Dùng đúng tệp trần hoặc sàn. Tệp lưu thông số. Diện tích và số viên được tính từ bản vẽ nhận.
+2. Chạy lệnh hatch, chọn loại rồi bấm trong vùng kín hoặc chọn nhiều polyline kín. Có bốn kiểu gồm vuông / chữ nhật, xương cá, lục giác và **Vật liệu tấm lớn**. Mỗi vùng có ký hiệu tại tâm. Ví dụ `AP-01` và `AP01` đều điền SP = AP và NO = 01.
+3. Với kiểu lát theo viên, chọn góc để đặt hai hướng hoặc trung điểm để đặt ba hướng. Chọn `LienKe` rồi bấm viên mốc hoặc hatch liền kề cùng nhóm để nối ron. Dùng cùng thông số và góc quay. Có thể phủ thêm hatch vật liệu để phân biệt các loại cùng kích thước. Tấm lớn chỉ dùng mẫu AutoCAD và tính diện tích.
+4. Trong lệnh quản lý, **Lưu và chèn bảng** tạo bảng thống kê. **Tạo bảng ký hiệu** mở danh sách mặc định chọn tất cả, có tùy chọn ghi tổng diện tích. Mỗi block theo tên vật liệu gồm ô mẫu 20 × 20 mm và ô thông tin 30 × 20 mm ở bên phải. Kích thước theo tỷ lệ hiện hành, mỗi hàng 7 block.
+
+Chèn lại bảng để cập nhật số liệu. Mỗi vị trí bị cắt tính một viên, chưa gồm hao hụt hay tận dụng phần thừa.
 
 **Cắt lớp vật liệu**
 
