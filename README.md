@@ -1,10 +1,12 @@
 # TA Tool
 
-Bản chính thức hiện tại là [TA Tool v1.6.3.18](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.18) cho AutoCAD 2022–2026 trên Windows x64.
+Bản chính thức hiện tại là [TA Tool v1.6.3.19](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.19) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.18](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.18/TA_Tool_Setup_1.6.3.18.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+[Tải Setup 1.6.3.19](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.19/TA_Tool_Setup_1.6.3.19.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
 
-**Cập nhật KHC**
+**KHC sau khi gộp file**
+
+KHC tìm cụm tên gốc ở bất kỳ vị trí nào trong tên block, không phân biệt chữ hoa và chữ thường. Ví dụ, `MB_T01$0$Door_GL1_GOP_02` vẫn dùng mã DK.
 
 - `CUA DI` có Visibility `Cua 30` dùng mã **DC**. Quy cách ghi “Cửa thép chống cháy sơn tĩnh điện màu ghi, EI60 (mở quay, có gioăng chống cháy, tay co thủy lực)”.
 - `Door_GL1` và `Door_GL2` dùng mã **DK**. Quy cách ghi “Cửa đi Kính cường lực dày 10 mm, mở quay 2 chiều, bản lề sàn thủy lực âm nền, phụ kiện kẹp kính và tay nắm inox 304 đồng bộ.”
