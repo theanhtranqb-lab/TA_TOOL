@@ -1,8 +1,16 @@
 # TA Tool
 
-Bản chính thức hiện tại là [TA Tool v1.6.3.17](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.17) cho AutoCAD 2022–2026 trên Windows x64.
+Bản chính thức hiện tại là [TA Tool v1.6.3.18](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.18) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.17](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.17/TA_Tool_Setup_1.6.3.17.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+[Tải Setup 1.6.3.18](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.18/TA_Tool_Setup_1.6.3.18.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+
+**Cập nhật KHC**
+
+- `CUA DI` có Visibility `Cua 30` dùng mã **DC**. Quy cách ghi “Cửa thép chống cháy sơn tĩnh điện màu ghi, EI60 (mở quay, có gioăng chống cháy, tay co thủy lực)”.
+- `Door_GL1` và `Door_GL2` dùng mã **DK**. Quy cách ghi “Cửa đi Kính cường lực dày 10 mm, mở quay 2 chiều, bản lề sàn thủy lực âm nền, phụ kiện kẹp kính và tay nắm inox 304 đồng bộ.”
+- `TA_VK1` dùng mã **VK** của nhóm vách kính.
+
+Chạy lại `KHC` và chọn cùng lúc các block cần đánh số để cập nhật ký hiệu theo chiều rộng.
 
 **Ký hiệu và hatch trần, sàn**
 

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.17",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.17/TA_Tool_Update_1.6.3.17.zip",
-  "sha256": "59D828110B62F7848996F0883B1DA41EBB005AFB9B98C44ED3C14CB8989A3983",
-  "notes": "Bảng ký hiệu sàn và trần dùng chữ MTEXT trên layer .A.070.Text, cao 2 mm khi in theo tỷ lệ hiện hành. Tên, quy cách và diện tích tự xuống dòng. TA báo mã và tên từng loại vượt khung 30 × 20 mm để sửa trước khi chèn."
+  "version": "1.6.3.18",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.18/TA_Tool_Update_1.6.3.18.zip",
+  "sha256": "73722084F85627A2EDC36413750973FD10699F49BC9BFB5391580FDB56B96066",
+  "notes": "KHC nhận CUA DI có Visibility Cua 30 là DC, Door_GL1 và Door_GL2 là DK, TA_VK1 là VK. Cập nhật quy cách cửa thép chống cháy EI60 và cửa kính cường lực 10 mm."
 }
