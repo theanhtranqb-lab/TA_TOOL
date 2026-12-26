@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.20",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.20/TA_Tool_Update_1.6.3.20.zip",
-  "sha256": "81D9A6BDB42F316C97E5ACE195B58B09B870564A1497B7F65783EC23A4E986B8",
-  "notes": "VX nhận Enter sau khi nhập tỷ lệ. TAOPTION hiển thị chữ trắng trong nhóm Thống kê. DTS làm sáng các cột chỉ đọc. Hộp xác nhận tự điều chỉnh kích thước theo nội dung."
+  "version": "1.6.3.21",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.21/TA_Tool_Update_1.6.3.21.zip",
+  "sha256": "3972B45F0A60B1A897724FCFE2A3ABC989A3960CF01567DF35D2F544E1610F80",
+  "notes": "DTS mở thẳng bảng chỉnh sửa và gom thao tác tệp, Excel vào File Shetset. Bổ sung phím tắt F2–F9 và Esc theo chức năng của từng hộp thoại TA Tool."
 }

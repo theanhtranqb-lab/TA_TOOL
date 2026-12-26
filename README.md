@@ -1,8 +1,26 @@
 # TA Tool
 
-Bản chính thức hiện tại là [TA Tool v1.6.3.20](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.20) cho AutoCAD 2022–2026 trên Windows x64.
+Bản chính thức hiện tại là [TA Tool v1.6.3.21](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.21) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.20](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.20/TA_Tool_Setup_1.6.3.20.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+[Tải Setup 1.6.3.21](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.21/TA_Tool_Setup_1.6.3.21.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+
+**DTS và phím tắt trong TA Tool**
+
+DTS mở ở trang **Chỉnh sửa bảng**. Chọn **File Shetset** để mở, tải lại, gộp Sheet Set, thiết lập sao lưu hoặc nhập, xuất Excel. Các nút chỉnh sửa nằm trên một hàng dưới bảng.
+
+| Phím | Thao tác |
+| --- | --- |
+| F2 | Lưu, kể cả giá trị đang gõ trong ô hợp lệ |
+| F3 | Tạo tự động |
+| F4 | Điền ô bên dưới |
+| F5 | Tải lại trên trang có nút tải lại |
+| F6 | Sắp xếp |
+| F7 | Sắp xếp dòng theo Layout trong DTS |
+| F8 | Chọn dòng đỏ |
+| F9 | Bỏ chọn |
+| Esc | Hủy thao tác hoặc đóng hộp thoại |
+
+Phím hoạt động khi cửa sổ TA Tool nhận bàn phím và trang đang mở có nút tương ứng. Để sửa ô, gõ trực tiếp hoặc nhấp đúp. Trong TAOPTION, F2 gọi nút Lưu của nhóm đang mở. Rê chuột lên nút để xem phím tắt khi nhãn ngắn.
 
 **Giao diện VX, TAOPTION và DTS**
 
