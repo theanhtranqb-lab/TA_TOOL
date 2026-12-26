@@ -1,8 +1,14 @@
 # TA Tool
 
-Bản chính thức hiện tại là [TA Tool v1.6.3.21](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.21) cho AutoCAD 2022–2026 trên Windows x64.
+Bản chính thức hiện tại là [TA Tool v1.6.3.22](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.22) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.21](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.21/TA_Tool_Setup_1.6.3.21.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+[Tải Setup 1.6.3.22](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.22/TA_Tool_Setup_1.6.3.22.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+
+**TAOPTION · Kiến trúc và Quy hoạch**
+
+- Khi đủ chỗ, **Kiến trúc** hiển thị 4 cột gồm Tường, Cửa đi, Cửa sổ và Tên phòng. **Quy hoạch** hiển thị 3 cột gồm Mốc tọa độ, Bảng tọa độ và Ảnh Google Maps.
+- Khi cửa sổ nhỏ, các nhóm chuyển thành tab phía trên. Nội dung đang nhập được giữ nguyên khi đổi kích thước. Nhấn **F2** để lưu hoặc **Esc** để đóng.
+- Bổ sung dấu tiếng Việt cho nhãn, hướng dẫn và thông báo trong Quy hoạch, Hatch, Danh mục BV, Khung tên và Dịch text.
 
 **DTS và phím tắt trong TA Tool**
 
