@@ -1,8 +1,30 @@
 # TA Tool
 
-Bản chính thức hiện tại là [TA Tool v1.6.3.22](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.22) cho AutoCAD 2022–2026 trên Windows x64.
+Bản chính thức hiện tại là [TA Tool v1.6.3.23](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.23) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.22](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.22/TA_Tool_Setup_1.6.3.22.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+[Tải Setup 1.6.3.23](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.23/TA_Tool_Setup_1.6.3.23.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+
+**Danh mục ký hiệu sàn, trần, tường và mặt đứng**
+
+- Dùng chung mẫu trong **TAOPTION → Hatch**. Chọn nhiều mẫu, tạo kiểu lát mới hoặc dùng lại một mẫu cho nhiều vị trí.
+- Mỗi DWG lưu bốn danh mục riêng. Mã tự tăng theo từng mã vật liệu. Kéo thả hoặc nhấn ↑ ↓ để đổi thứ tự mà vẫn giữ mã.
+- Nếu danh mục trống, lệnh Hatch tự mở đúng danh mục. Lưu loại đầu tiên để tiếp tục hoặc nhấn Hủy để dừng.
+- Lệnh ký hiệu ưu tiên mã trong bản vẽ. Nếu một Hatch chưa gắn mã khớp nhiều vị trí, hãy chọn dòng cần dùng.
+
+| Hạng mục | Danh mục | Hatch | Ký hiệu |
+| --- | --- | --- | --- |
+| Sàn | `DANHMUCKYHIEUSAN` / `DMS` | `HATCHSAN` / `HSAN` | `KYHIEUSAN` / `KHS` |
+| Trần | `DANHMUCKYHIEUTRAN` / `DMTR` | `HATCHTRAN` / `HTR` | `KYHIEUTRAN` / `KHT` |
+| Tường | `DANHMUCKYHIEUTUONG` / `DMT` | `HATCHTUONG` / `HTU` | `KYHIEUTUONG` / `KHTU` |
+| Mặt đứng | `DANHMUCKYHIEUMATDUNG` / `DMMD` | `HATCHMATDUNG` / `HMD` | `KYHIEUMATDUNG` / `KHMD` |
+
+Dùng được cả `HATCH_SAN`, `HATCH_TRAN`, `HATCH_TUONG` và `HATCH_MATDUNG`. Phím `HS` vẫn dành cho mẫu Sàn Gạch 600×600. Hai lệnh quản lý cũ `KYHIEU_SAN` và `KYHIEU_TRAN` được thay bằng `DMS` và `DMTR`. Dữ liệu sàn, trần trong DWG cũ vẫn được đọc.
+
+**Chọn từ thư viện** cho phép tìm theo tên, mã vật liệu hoặc mẫu Hatch. **Tạo mới** lưu ngay vào TAOPTION và thêm mẫu vào danh mục đang mở. Nếu hủy danh mục sau đó, mẫu vẫn còn trong thư viện. **Sửa** chỉ thay đổi thông tin của dòng đang chọn trong DWG. **Xóa** giữ nguyên thư viện và đối tượng đã vẽ.
+
+Ví dụ chọn GT, GG, GT sẽ tạo GT01, GG01, GT02. Khi thiếu mã vật liệu, tiền tố mặc định theo thứ tự sàn, trần, tường, mặt đứng là SP, AP, WP, FP. **Đánh lại ký hiệu** chỉ đổi mã trong danh mục. Các block và bảng đã chèn giữ nguyên. **Cập nhật từ thư viện** lấy lại thông số cho dòng đang chọn, giữ mã và vị trí.
+
+Cấu hình block ở **TAOPTION → Ký hiệu**. Sàn và trần mặc định dùng `.SPEC_CAP_Floor`, `.SPEC_CAP_Celling` với SP và NO. Tường và mặt đứng dùng `.SPEC_CAP_WALL`, `.SPEC_CAP_FINISH` với SP-VL.
 
 **TAOPTION · Kiến trúc và Quy hoạch**
 
@@ -45,14 +67,9 @@ KHC tìm cụm tên gốc ở bất kỳ vị trí nào trong tên block, không
 
 Chạy lại `KHC` và chọn cùng lúc các block cần đánh số để cập nhật ký hiệu theo chiều rộng.
 
-**Ký hiệu và hatch trần, sàn**
+**Hatch và bảng ký hiệu**
 
-| Hạng mục | Quản lý | Tạo hatch | Layer | Block ký hiệu |
-| --- | --- | --- | --- | --- |
-| Trần | `KYHIEU_TRAN` | `HATCH_TRAN` | `.A.400.Tran` | `.SPEC_CAP_Celling` |
-| Sàn | `KYHIEU_SAN` | `HATCH_SAN` | `.A.500.San` | `.SPEC_CAP_Floor` |
-
-1. Thêm loại vật liệu trong lệnh quản lý. Có thể **Xuất JSON** hoặc **Nhập JSON** để dùng lại danh mục ở bản vẽ khác. Dùng đúng tệp trần hoặc sàn. Tệp lưu thông số. Diện tích và số viên được tính từ bản vẽ nhận.
+1. Mở danh mục tương ứng. Xuất JSON để lưu danh sách. Khi nhập JSON, cần có mẫu tương ứng trong TAOPTION.
 2. Chạy lệnh hatch, chọn loại rồi bấm trong vùng kín hoặc chọn nhiều polyline kín. Có bốn kiểu gồm vuông / chữ nhật, xương cá, lục giác và **Vật liệu tấm lớn**. Mỗi vùng có ký hiệu tại tâm. Ví dụ `AP-01` và `AP01` đều điền SP = AP và NO = 01.
 3. Với kiểu lát theo viên, chọn góc để đặt hai hướng hoặc trung điểm để đặt ba hướng. Chọn `LienKe` rồi bấm viên mốc hoặc hatch liền kề cùng nhóm để nối ron. Dùng cùng thông số và góc quay. Có thể phủ thêm hatch vật liệu để phân biệt các loại cùng kích thước. Tấm lớn chỉ dùng mẫu AutoCAD và tính diện tích.
 4. Trong lệnh quản lý, **Lưu và chèn bảng** tạo bảng thống kê. **Tạo bảng ký hiệu** mở danh sách mặc định chọn tất cả, có tùy chọn ghi tổng diện tích. Mỗi block theo tên vật liệu gồm ô mẫu 20 × 20 mm và ô thông tin 30 × 20 mm ở bên phải. Kích thước theo tỷ lệ hiện hành, mỗi hàng 7 block.

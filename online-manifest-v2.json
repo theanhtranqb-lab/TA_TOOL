@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.22",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.22/TA_Tool_Update_1.6.3.22.zip",
-  "sha256": "C66D35C4A11833F3508F5854D9F59A5D79D9E4B7F483AE0ED549867FFA3F7FD7",
-  "notes": "TAOPTION hiển thị Kiến trúc thành 4 cột và Quy hoạch thành 3 cột khi đủ chỗ. Thu nhỏ cửa sổ để chuyển sang tab phía trên. Bổ sung dấu tiếng Việt trong các trang thiết lập."
+  "version": "1.6.3.23",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.23/TA_Tool_Update_1.6.3.23.zip",
+  "sha256": "A33C746FDF40D785A01F519408F7AC22AB9F57CCE31C4D133EA32146DDB91E52",
+  "notes": "DMS, DMTR, DMT và DMMD dùng thư viện Hatch chung của TAOPTION. Đánh số riêng theo mã vật liệu. Hatch tự mở danh mục khi chưa có loại."
 }
