@@ -1,8 +1,15 @@
 # TA Tool
 
-Bản chính thức hiện tại là [TA Tool v1.6.3.19](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.19) cho AutoCAD 2022–2026 trên Windows x64.
+Bản chính thức hiện tại là [TA Tool v1.6.3.20](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.20) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.19](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.19/TA_Tool_Setup_1.6.3.19.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+[Tải Setup 1.6.3.20](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.20/TA_Tool_Setup_1.6.3.20.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+
+**Giao diện VX, TAOPTION và DTS**
+
+- `VX` hiển thị trọn dòng hướng dẫn. Nhập `100` rồi nhấn **Enter** để đặt tỷ lệ 1:100. Nhấn **Esc** để hủy.
+- Trong **TAOPTION → Thống kê**, mã và tên nhóm lệnh chưa chọn có chữ trắng trên nền tối.
+- Trong **DTS**, các cột chỉ đọc như **Số tờ cũ** và **Tên bản vẽ cũ** có nền sáng hơn. Màu cảnh báo vẫn được ưu tiên.
+- Hộp xác nhận khi lưu DTS và các thông báo dùng chung tự điều chỉnh kích thước, xuống dòng cho đường dẫn dài. Nội dung vượt màn hình được chia trang, không dùng thanh cuộn.
 
 **KHC sau khi gộp file**
 

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.19",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.19/TA_Tool_Update_1.6.3.19.zip",
-  "sha256": "E22AB7859410F2985D4D6554A282D269FA7ED608686D25B475EA58ADC1041188",
-  "notes": "KHC nhận tên block chứa CUA DI, Door_GL1, Door_GL2 hoặc TA_VK1 sau khi gộp file. CUA DI vẫn cần Visibility Cua 30 để dùng mã DC."
+  "version": "1.6.3.20",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.20/TA_Tool_Update_1.6.3.20.zip",
+  "sha256": "81D9A6BDB42F316C97E5ACE195B58B09B870564A1497B7F65783EC23A4E986B8",
+  "notes": "VX nhận Enter sau khi nhập tỷ lệ. TAOPTION hiển thị chữ trắng trong nhóm Thống kê. DTS làm sáng các cột chỉ đọc. Hộp xác nhận tự điều chỉnh kích thước theo nội dung."
 }
