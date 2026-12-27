@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.23",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.23/TA_Tool_Update_1.6.3.23.zip",
-  "sha256": "A33C746FDF40D785A01F519408F7AC22AB9F57CCE31C4D133EA32146DDB91E52",
-  "notes": "DMS, DMTR, DMT và DMMD dùng thư viện Hatch chung của TAOPTION. Đánh số riêng theo mã vật liệu. Hatch tự mở danh mục khi chưa có loại."
+  "version": "1.6.3.24",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.24/TA_Tool_Update_1.6.3.24.zip",
+  "sha256": "742AE401737B1C285AC27A55D16AAAA1B36274CBA88FFF620568761EA1AE1503",
+  "notes": "TAOPTION → Cấu tạo hỗ trợ sao chép nhiều lớp và nhập nhiều cấu tạo từ TXT hoặc JSON. Tự chọn vị trí theo mã."
 }

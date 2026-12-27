@@ -1,8 +1,15 @@
 # TA Tool
 
-Bản chính thức hiện tại là [TA Tool v1.6.3.23](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.23) cho AutoCAD 2022–2026 trên Windows x64.
+Bản chính thức hiện tại là [TA Tool v1.6.3.24](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.24) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.23](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.23/TA_Tool_Setup_1.6.3.23.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+[Tải Setup 1.6.3.24](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.24/TA_Tool_Setup_1.6.3.24.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+
+**TAOPTION → Cấu tạo → Thư viện**
+
+- Chọn nhiều lớp bằng Shift hoặc Ctrl. Dùng Ctrl+C rồi Ctrl+V để chèn sau dòng cuối đã chọn. Bấm Lưu để giữ thay đổi.
+- Chọn **Nhập TXT / JSON** để thêm nhiều cấu tạo. Với TXT, ghi mã, tên và từng lớp trên các dòng riêng. Để một dòng trống giữa hai cấu tạo.
+- Vị trí được xác định theo chữ đầu mã. Khi gặp mã lạ, chọn vị trí và kiểm tra mã thêm tiền tố trước khi nhập. Mã có sẵn trong thư viện được bỏ qua.
+- [Tải hướng dẫn và mẫu cho ChatGPT](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.24/Huong-dan-ChatGPT-TAOption-Cau-tao.md)
 
 **Danh mục ký hiệu sàn, trần, tường và mặt đứng**
 
