@@ -1,8 +1,14 @@
 # TA Tool
 
-Bản chính thức hiện tại là [TA Tool v1.6.3.24](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.24) cho AutoCAD 2022–2026 trên Windows x64.
+Bản chính thức hiện tại là [TA Tool v1.6.3.25](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.25) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.24](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.24/TA_Tool_Setup_1.6.3.24.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+[Tải Setup 1.6.3.25](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.25/TA_Tool_Setup_1.6.3.25.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+
+**R2L và R2LS**
+
+- Có thể chọn chung khung ngang và dọc trong một lần chạy R2L. Khung ngang và vuông giữ nguyên hướng.
+- Với khung dọc, Mview hiển thị bản vẽ theo chiều ngang sau khi xoay 90° ngược chiều kim đồng hồ. Khung tên và Field giữ nguyên vị trí và hướng.
+- Dùng cài đặt R2LS hiện có. Không cần bật thêm tùy chọn.
 
 **TAOPTION → Cấu tạo → Thư viện**
 

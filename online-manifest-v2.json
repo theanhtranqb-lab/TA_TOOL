@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.24",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.24/TA_Tool_Update_1.6.3.24.zip",
-  "sha256": "742AE401737B1C285AC27A55D16AAAA1B36274CBA88FFF620568761EA1AE1503",
-  "notes": "TAOPTION → Cấu tạo hỗ trợ sao chép nhiều lớp và nhập nhiều cấu tạo từ TXT hoặc JSON. Tự chọn vị trí theo mã."
+  "version": "1.6.3.25",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.25/TA_Tool_Update_1.6.3.25.zip",
+  "sha256": "0182144B7413D5E936D01746FE9B2607F6B8397FB652821D73770933359B16A8",
+  "notes": "R2L tự nhận diện từng khung. Khung dọc xoay 90° ngược chiều kim đồng hồ trên Layout, giữ nguyên khung tên và Field."
 }
