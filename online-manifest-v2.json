@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.25",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.25/TA_Tool_Update_1.6.3.25.zip",
-  "sha256": "0182144B7413D5E936D01746FE9B2607F6B8397FB652821D73770933359B16A8",
-  "notes": "R2L tự nhận diện từng khung. Khung dọc xoay 90° ngược chiều kim đồng hồ trên Layout, giữ nguyên khung tên và Field."
+  "version": "1.6.3.27",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.27/TA_Tool_Update_1.6.3.27.zip",
+  "sha256": "054093C9FBDD708EC83765AD9532E36BAC6FC6F86DC4E9F730E63C6D117ECFC0",
+  "notes": "TADOOR va TADOOREDIT: Xingfa 55, DG, DC, kinh mo DASH 25, trang chi tiet tu dong."
 }
