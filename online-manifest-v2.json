@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.28",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.28/TA_Tool_Update_1.6.3.28.zip",
-  "sha256": "8DD5FF628F7D2F68D00E0CB79494A73C35D7799C6E701C0637F9B4DFA8ACA193",
-  "notes": "TADOOR va TADOOREDIT: Xingfa 55 cua ket hop, cua 2 canh lech, chi tiet TA55."
+  "version": "1.6.3.29",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.29/TA_Tool_Update_1.6.3.29.zip",
+  "sha256": "9679B550C1FD3359A3233D74FB316F4E2A07DB996E88346235F0A9B80B74ACC3",
+  "notes": "TADOOR va TADOOREDIT: Thiet ke luoi, 84 mau XF, mat cat, phu kien va ban le R05."
 }
