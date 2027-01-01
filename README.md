@@ -1,8 +1,12 @@
 # TA Tool
 
-Bản chính thức hiện tại là [TA Tool v1.6.3.25](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.25) cho AutoCAD 2022–2026 trên Windows x64.
+Bản chính thức hiện tại là [TA Tool v1.6.3.30](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.30) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.25](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.25/TA_Tool_Setup_1.6.3.25.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+[Tải Setup 1.6.3.30](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.30/TA_Tool_Setup_1.6.3.30.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+
+**TAROOM · AutoCAD 2025–2026**
+
+Triển khai mặt đứng theo kiểu trải phẳng hoặc theo hướng nhìn. Chọn điểm trong phòng kín hoặc chọn polyline bao phòng, kiểm tra vị trí và kiểu cửa TADoor, sau đó đặt mặt đứng kèm ba hàng kích thước. [Xem hướng dẫn và giới hạn](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.30).
 
 **R2L và R2LS**
 
