@@ -1,8 +1,20 @@
 # TA Tool
 
-Bản chính thức hiện tại là [TA Tool v1.6.3.30](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.30) cho AutoCAD 2022–2026 trên Windows x64.
+Bản chính thức hiện tại là [TA Tool v1.6.3.31](https://github.com/theanhtranqb-lab/TA_TOOL/releases/tag/v1.6.3.31) cho AutoCAD 2022–2026 trên Windows x64.
 
-[Tải Setup 1.6.3.30](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.30/TA_Tool_Setup_1.6.3.30.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+[Tải Setup 1.6.3.31](https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.31/TA_Tool_Setup_1.6.3.31.zip). Đóng AutoCAD, giải nén toàn bộ rồi chạy `TA_Tool_Setup.exe`. Từ phiên bản 1.6.3 trở lên, có thể chạy `TAUPDATE` để cập nhật qua `online-manifest-v2.json`. Máy dùng bản 1.6.2 trở xuống cần chạy Setup một lần.
+
+## Thư viện TA DNB tích hợp · AutoCAD 2025–2026
+
+- 71 Dynamic Block gồm 41 mẫu nội thất và 30 mẫu vệ sinh, tích hợp trong thư viện được bảo vệ của TA Tool.
+- Dùng `TADNBLIB` để nạp toàn bộ, `TAHOMELIB` cho nội thất hoặc `TAWCLIB` cho thiết bị vệ sinh.
+- `TADNBGRID` tạo bốn ô. `TADNB` tạo block từ mặt bằng, mặt đứng và hai mặt bên. Chọn hình bằng HINH_CHIEU và đặt cao độ bằng CAO_LAP.
+- `TAROOM` nhận thiết bị mặt bằng sát vách, cách vách dưới 400 mm và đúng hướng. Chưa tự chiếu đồ giữa phòng.
+
+Dùng `TAUPDATE` hoặc đóng AutoCAD, giải nén trọn bộ Setup và chạy `TA_Tool_Setup.exe`. Không nạp DLL thử TADNB.dll hoặc TAROOMWC.dll cùng bản tích hợp.
+
+Đã thử trên AutoCAD 2025. Chưa thử trực tiếp trên AutoCAD 2026. Bản AutoCAD 2022–2024 không có nhóm lệnh DNB và TAROOM.
+
 
 **TAROOM · AutoCAD 2025–2026**
 
