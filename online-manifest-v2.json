@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "TA-TOOL-V1",
-  "version": "1.6.3.31",
-  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.31/TA_Tool_Update_1.6.3.31.zip",
-  "sha256": "E5B0CFE62B0A09EE7A93D4A6F99818E2C4761EC6DF20535EE2D31506D65BA57E",
-  "notes": "TA DNB: 71 mau trong thu vien bao ve. TADNBGRID, TADNB, TADNBLIB, TAHOMELIB, TAWCLIB, TAROOM."
+  "version": "1.6.3.32",
+  "packageUrl": "https://github.com/theanhtranqb-lab/TA_TOOL/releases/download/v1.6.3.32/TA_Tool_Update_1.6.3.32.zip",
+  "sha256": "43610E143748380BC11968C08F400294F391F2FDE7611EFC214F41462C05AD40",
+  "notes": "TRICHCHITIET_NEW: trích chi tiết 2D, tỉ lệ VX, AutoDim và đóng block trong DLL TA Tool."
 }
